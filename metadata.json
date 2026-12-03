@@ -1,0 +1,6 @@
+{
+  "name": "Psikologi Transpersonal — William James & Ken Wilber",
+  "description": "Presentasi web interaktif Kelompok 5 untuk mata kuliah Psikologi Transpersonal: Konsep Psikologi Transpersonal Menurut William James dan Ken Wilber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
